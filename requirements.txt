@@ -1,0 +1,5 @@
+opencv-python
+twilio
+pystray
+Pillow
+python-dotenv
