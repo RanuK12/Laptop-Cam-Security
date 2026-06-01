@@ -252,3 +252,7 @@ Todos los ajustes están en `config.py`:
 ## 📄 Licencia
 
 MIT — usalo, forkealo, mejoralo.
+
+## Licencia
+
+MIT — © 2026 Ranuk IT Solutions | ranuk.dev
